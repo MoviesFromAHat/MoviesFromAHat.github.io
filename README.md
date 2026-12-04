@@ -30,7 +30,9 @@ make people feel like they're not welcome because they're "spoiling the fun"
 ### Adding movies to the list
 
 1. Anyone can add movies to the list.
-2. Movies can be added to the list via a PR against the
+2. Recommend a movie with the
+   [recommendation form](https://forms.gle/PQUW1Z4B9fcgwMUK6), or open a PR
+   against the
    [git repo](https://github.com/MoviesFromAHat/MoviesFromAHat.github.io/)
 3. We're looking for movies that flew under the radar, not blockbusters. (Think
    "Krull", not "Lord of the Rings")
