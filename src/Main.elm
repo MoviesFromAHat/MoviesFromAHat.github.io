@@ -4,7 +4,7 @@ import Browser
 import Browser.Navigation as Nav
 import Genre exposing (Genre)
 import Html exposing (Html, a, button, div, h2, text)
-import Html.Attributes exposing (class, href, id, type_)
+import Html.Attributes exposing (class, href, id, rel, target, type_)
 import Html.Events exposing (onClick)
 import Markdown
 import Movie exposing (Movie)
@@ -199,12 +199,18 @@ section title model movies =
         ]
 
 
+recommendUrl : String
+recommendUrl =
+    "https://forms.gle/PQUW1Z4B9fcgwMUK6"
+
+
 appHeader : Model -> Html Msg
 appHeader model =
     div [ class "Header" ]
         [ div [ class "Navigation" ]
             [ a [ href "#movies" ] [ text "The Movies" ]
             , a [ href "#rules" ] [ text "The Rules" ]
+            , a [ href recommendUrl, target "_blank", rel "noopener" ] [ text "Recommend a Movie" ]
             ]
         , div [ class "SelectionControls" ]
             [ button [ onClick SelectMovie, type_ "button" ]
@@ -247,7 +253,7 @@ rulesView =
 ### Adding movies to the list
 
 1. Anyone can add movies to the list.
-2. Movies can be added to the list via a PR against the [git repo](https://github.com/MoviesFromAHat/MoviesFromAHat.github.io/)
+2. Recommend a movie with the [recommendation form](https://forms.gle/PQUW1Z4B9fcgwMUK6), or open a PR against the [git repo](https://github.com/MoviesFromAHat/MoviesFromAHat.github.io/)
 3. We're looking for movies that flew under the radar, not blockbusters. (Think "Krull", not "Lord of the Rings")
 4. Use common sense. You'll be watching this with your co-workers. Be mindful of them and the power differentials that exist in the workspace.
 5. Movies with nudity, sexual content, sexual assault, excessive violence or other factors might be quality films, but not appropriate for a workplace viewing. These can be listed to allow sharing of recommended movies, but should tagged as NSFW and will not be chosen to be viewed at work.
