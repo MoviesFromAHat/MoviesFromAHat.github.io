@@ -1,25 +1,24 @@
-module Movie exposing (..)
+module Movie exposing
+    ( Date
+    , Movie
+    , WatchState(..)
+    , date
+    , isWatched
+    , matchGenres
+    , movieCard
+    , movieModal
+    , watchDateKey
+    )
 
-import Html exposing (Html, div, img, text, a, button, p, h2, h5, ul, b, li)
-import Html.Attributes exposing (src, href, target, type_, autofocus)
-import Html.Events exposing (onClick)
-import AppCss.Helpers exposing (class, classList)
-import AppCss as Style
-import Time.Date exposing (Date, day, month, year)
-import Set exposing (Set)
 import Genre exposing (Genre)
-import Json.Decode as Decode exposing (string, list)
-import Json.Decode.Pipeline exposing (decode, hardcoded, optional, required)
-import JustWatch
+import Html exposing (Html, a, button, div, h2, img, text)
+import Html.Attributes exposing (autofocus, class, classList, href, src, target, type_)
+import Html.Events exposing (onClick)
+import Set exposing (Set)
+
 
 
 -- Types
-
-
-type MovieSelection
-    = NotSelected
-    | Selected Movie
-    | Loaded MovieDetails
 
 
 type alias Movie =
@@ -34,9 +33,10 @@ type alias Movie =
     }
 
 
-type alias Rating =
-    { source : String
-    , value : String
+type alias Date =
+    { year : Int
+    , month : Int
+    , day : Int
     }
 
 
@@ -45,38 +45,9 @@ type WatchState
     | Watched Date
 
 
-type alias MovieDetails =
-    { movie : Movie
-    , rated : String
-    , runtime : String
-    , director : String
-    , writer : String
-    , actors : String
-    , plot : String
-    , ratings : List Rating
-    , offers : JustWatch.MovieOffers
-    }
-
-
-decodeMovieData : Movie -> Decode.Decoder MovieDetails
-decodeMovieData movie =
-    Json.Decode.Pipeline.decode MovieDetails
-        |> Json.Decode.Pipeline.hardcoded movie
-        |> Json.Decode.Pipeline.required "Rated" Decode.string
-        |> Json.Decode.Pipeline.required "Runtime" Decode.string
-        |> Json.Decode.Pipeline.required "Director" Decode.string
-        |> Json.Decode.Pipeline.required "Writer" Decode.string
-        |> Json.Decode.Pipeline.required "Actors" Decode.string
-        |> Json.Decode.Pipeline.required "Plot" Decode.string
-        |> Json.Decode.Pipeline.required "Ratings" (Decode.list ratingDecoder)
-        |> Json.Decode.Pipeline.hardcoded JustWatch.Loading
-
-
-ratingDecoder : Decode.Decoder Rating
-ratingDecoder =
-    Json.Decode.Pipeline.decode Rating
-        |> Json.Decode.Pipeline.required "Source" Decode.string
-        |> Json.Decode.Pipeline.required "Value" Decode.string
+date : Int -> Int -> Int -> Date
+date y m d =
+    { year = y, month = m, day = d }
 
 
 
@@ -93,24 +64,21 @@ isWatched movie =
             True
 
 
-watchDate : Movie -> Maybe Date
-watchDate movie =
+{-| A comparable key for sorting by watch date. Unwatched movies sort first.
+-}
+watchDateKey : Movie -> ( Int, Int, Int )
+watchDateKey movie =
     case movie.watched of
         Unwatched ->
-            Nothing
+            ( 0, 0, 0 )
 
-        Watched date ->
-            Just date
+        Watched d ->
+            ( d.year, d.month, d.day )
 
 
 matchGenres : Set Genre -> Movie -> Bool
 matchGenres genres movie =
-    case Set.size genres of
-        0 ->
-            True
-
-        _ ->
-            Set.size (Set.intersect genres movie.genres) > 0
+    Set.isEmpty genres || not (Set.isEmpty (Set.intersect genres movie.genres))
 
 
 
@@ -120,126 +88,47 @@ matchGenres genres movie =
 moviePoster : Movie -> Html msg
 moviePoster movie =
     img
-        [ class [ Style.Poster ]
+        [ class "Poster"
         , src ("posters/" ++ movie.img)
+        , Html.Attributes.alt movie.title
         ]
         []
 
 
 movieCard : (Movie -> msg) -> Set Genre -> Movie -> Html msg
 movieCard focusMovie selectedGenres movie =
-    let
-        filtered =
-            case Set.size selectedGenres of
-                0 ->
-                    False
-
-                _ ->
-                    Set.size (Set.intersect movie.genres selectedGenres) == 0
-    in
-        button
-            [ classList
-                [ ( Style.MovieCard, True )
-                , ( Style.Filterable, True )
-                , ( Style.Filtered, filtered )
-                ]
-            , onClick <| focusMovie <| movie
-            , type_ "button"
+    button
+        [ classList
+            [ ( "MovieCard", True )
+            , ( "Filterable", True )
+            , ( "Filtered", not (matchGenres selectedGenres movie) )
             ]
-            [ moviePoster movie
-            , div
-                [ class [ Style.Title ] ]
-                [ text movie.title ]
-            , notesView movie
-            ]
-
-
-ratingsList : List Rating -> Html msg
-ratingsList ratings =
-    ratings
-        |> List.map (\l -> li [] [ text (l.source ++ " - "), b [] [ text l.value ] ])
-        |> ul []
-
-
-movieModalBase : msg -> List (Html msg) -> Html msg
-movieModalBase closeModal contents =
-    div
-        [ class [ Style.MovieModal ]
+        , onClick (focusMovie movie)
+        , type_ "button"
         ]
-        ([ button
-            [ class [ Style.CloseButton ]
+        [ moviePoster movie
+        , div [ class "Title" ] [ text movie.title ]
+        , notesView movie
+        ]
+
+
+movieModal : Movie -> msg -> Html msg
+movieModal movie closeModal =
+    div [ class "MovieModal" ]
+        [ button
+            [ class "CloseButton"
             , onClick closeModal
             , autofocus True
+            , type_ "button"
+            , Html.Attributes.attribute "aria-label" "Close"
             ]
-            [ text "❌"
-            ]
-         ]
-            ++ contents
-        )
-
-
-movieOffer : JustWatch.Offer -> List (Html msg)
-movieOffer offer =
-    [ a [ href offer.url, target "_blank" ]
-        [ text ((toString offer.provider) ++ " " ++ (toString offer.offerType))
-        ]
-    ]
-
-
-movieOffers : MovieDetails -> Html msg
-movieOffers movie =
-    case movie.offers of
-        JustWatch.Loading ->
-            h5 [] [ text "Searching for movie viewing options..." ]
-
-        JustWatch.NoResults ->
-            h5 [] [ text "Movie not found for streaming or purchase" ]
-
-        JustWatch.Results offers ->
-            div []
-                [ h5 [] [ text "Watch" ]
-                , div [ class [ Style.Grid ] ]
-                    (offers
-                        |> List.map (\offer -> div [ class [ Style.GridBlock ] ] (movieOffer offer))
-                    )
-                ]
-
-
-movieModal : MovieDetails -> msg -> Html msg
-movieModal movie closeModal =
-    movieModalBase closeModal
-        [ div [ class [ Style.LeftBar ] ]
-            [ moviePoster movie.movie
-            , div [ class [ Style.InfoBlock ] ]
-                [ ratingsList movie.ratings ]
-            ]
-        , div [ class [ Style.RightBar, Style.InfoBlock ] ]
-            [ h2 []
-                [ a [ href movie.movie.url, target "_blank" ] [ text movie.movie.title ]
-                , text (" - " ++ (toString movie.movie.year) ++ " - Rated " ++ movie.rated ++ " - " ++ movie.runtime)
-                ]
-            , p [] [ text movie.plot ]
-            , p [] [ text ("Directed by " ++ movie.director ++ ". Written by " ++ movie.writer ++ ".") ]
-            , p [] [ text ("Starring " ++ movie.actors) ]
-            , div []
-                (movie.movie.genres
-                    |> Set.toList
-                    |> List.map (\( g, t ) -> a [ href ("?genres=" ++ g) ] [ text t ])
-                )
-            , movieOffers movie
-            ]
-        ]
-
-
-offlineMovieModal : Movie -> msg -> Html msg
-offlineMovieModal movie closeModal =
-    movieModalBase closeModal
-        [ div [ class [ Style.LeftBar ] ]
+            [ text "❌" ]
+        , div [ class "LeftBar" ]
             [ moviePoster movie ]
-        , div [ class [ Style.RightBar, Style.InfoBlock ] ]
+        , div [ class "RightBar", class "InfoBlock" ]
             [ h2 []
                 [ a [ href movie.url, target "_blank" ] [ text movie.title ]
-                , text (" - " ++ (toString movie.year) ++ " - " ++ (toString movie.runtime) ++ "min")
+                , text (" - " ++ String.fromInt movie.year ++ " - " ++ String.fromInt movie.runtime ++ " min")
                 ]
             , div []
                 (movie.genres
@@ -252,22 +141,12 @@ offlineMovieModal movie closeModal =
 
 notesView : Movie -> Html msg
 notesView movie =
-    case movie.watched of
-        Unwatched ->
-            div [ class [ Style.Notes ] ]
-                [ text <|
-                    (toString movie.year)
-                        ++ ", "
-                        ++ (toString movie.runtime)
-                        ++ " min"
-                ]
+    div [ class "Notes" ]
+        [ text <|
+            case movie.watched of
+                Unwatched ->
+                    String.fromInt movie.year ++ ", " ++ String.fromInt movie.runtime ++ " min"
 
-        Watched date ->
-            div [ class [ Style.Notes ] ]
-                [ text <|
-                    (toString (month date))
-                        ++ "."
-                        ++ (toString (day date))
-                        ++ "."
-                        ++ (toString (year date))
-                ]
+                Watched d ->
+                    String.fromInt d.month ++ "." ++ String.fromInt d.day ++ "." ++ String.fromInt d.year
+        ]

@@ -1,16 +1,16 @@
-module Genre exposing (fromQueryString, multiSelectModel, selectionView, Genre, fromFlatList)
+module Genre exposing (Genre, fromFlatList, fromUrl, selectionView, toQueryString)
 
-import Set exposing (..)
-import Navigation exposing (..)
-import UrlParser as Url exposing (..)
-import Multiselect exposing (..)
-import Html exposing (Html, div, text)
-import AppCss.Helpers exposing (class)
-import AppCss exposing (..)
+import Html exposing (Html, button, div, text)
+import Html.Attributes exposing (attribute, class, classList, type_)
+import Html.Events exposing (onClick)
+import Set exposing (Set)
+import Url exposing (Url)
+import Url.Parser as Parser
+import Url.Parser.Query as Query
 
 
-{-| A (String, String) for value, Description.
-This is not a union type because making those comparable is poor.
+{-| A (value, label) pair, e.g. ( "sci-fi", "Sci-fi" ).
+This is a tuple rather than a custom type so it can live in a Set.
 -}
 type alias Genre =
     ( String, String )
@@ -21,8 +21,6 @@ toCapital str =
     String.toUpper (String.left 1 str) ++ String.dropLeft 1 str
 
 
-{-| Converts a List of strings to a Set of lowercase strings
--}
 fromFlatList : List String -> Set Genre
 fromFlatList genres =
     genres
@@ -30,31 +28,61 @@ fromFlatList genres =
         |> Set.fromList
 
 
-fromQueryString : Navigation.Location -> Set Genre
-fromQueryString location =
-    Url.parsePath (s "" <?> stringParam "genres") location
+{-| Read selected genres from a url like ?genres=horror+sci-fi
+-}
+fromUrl : Url -> Set Genre
+fromUrl url =
+    -- Ignore the path so this works for both / and /index.html
+    Parser.parse (Parser.query (Query.string "genres")) { url | path = "/" }
         |> Maybe.withDefault Nothing
         |> Maybe.withDefault ""
         |> String.split "+"
-        |> List.filter (\g -> not (String.isEmpty g))
+        |> List.filter (not << String.isEmpty)
         |> fromFlatList
 
 
-{-| Initializes a multiselect with an available and selected list
--}
-multiSelectModel : Set Genre -> Set Genre -> Multiselect.Model
-multiSelectModel available selected =
-    available
-        |> Set.toList
-        |> (\m -> Multiselect.initModel m "genrePicker")
-        |> (\m -> { m | selected = Set.toList selected })
+toQueryString : Set Genre -> String
+toQueryString selected =
+    if Set.isEmpty selected then
+        ""
+
+    else
+        selected
+            |> Set.toList
+            |> List.map Tuple.first
+            |> String.join "+"
+            |> (++) "?genres="
 
 
-selectionView : (Multiselect.Msg -> msg) -> Multiselect.Model -> Html msg
-selectionView updateSelection model =
-    div [ class [ GenreSelection ] ]
-        [ text "Genres"
-        , model
-            |> Multiselect.view
-            |> Html.map updateSelection
+selectionView : (Genre -> msg) -> msg -> Set Genre -> Set Genre -> Html msg
+selectionView toggle clear available selected =
+    div [ class "GenreSelection" ]
+        (List.map (chip toggle selected) (Set.toList available)
+            ++ (if Set.isEmpty selected then
+                    []
+
+                else
+                    [ button [ class "GenreClear", type_ "button", onClick clear ] [ text "Clear" ] ]
+               )
+        )
+
+
+chip : (Genre -> msg) -> Set Genre -> Genre -> Html msg
+chip toggle selected genre =
+    let
+        isSelected =
+            Set.member genre selected
+    in
+    button
+        [ classList [ ( "GenreChip", True ), ( "Selected", isSelected ) ]
+        , type_ "button"
+        , attribute "aria-pressed"
+            (if isSelected then
+                "true"
+
+             else
+                "false"
+            )
+        , onClick (toggle genre)
         ]
+        [ text (Tuple.second genre) ]

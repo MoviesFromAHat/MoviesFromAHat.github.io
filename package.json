@@ -1,26 +1,19 @@
 {
   "name": "movies-from-a-hat",
-  "version": "0.0.1",
+  "version": "1.0.0",
   "description": "Movies From a Hat",
   "repository": {
     "type": "git",
-    "url": "git@github.com:MoviesFromAHat/movies-from-a-hat.git"
+    "url": "git+https://github.com/MoviesFromAHat/MoviesFromAHat.github.io.git"
   },
   "scripts": {
-    "elm-setup": "elm-package install",
-    "elm-setup-auto": "elm-package install -y",
-    "build-css": "elm-css style/Stylesheets.elm",
-    "host": "elm-live src/Main.elm --debug --output=elm.js --before-build=./build-styles.sh --open",
-    "start": "npm run build-css && npm run host"
+    "build": "elm make src/Main.elm --optimize --output=elm.js",
+    "start": "elm-live src/Main.elm --open -- --debug --output=elm.js"
   },
   "devDependencies": {
-    "elm": "^0.18.0",
-    "elm-css": "^0.6.0",
-    "elm-live": "^2.7.4"
+    "elm": "^0.19.1-6",
+    "elm-live": "^4.0.2"
   },
-  "license": {
-    "type": "MIT",
-    "url": "http://www.opensource.org/licenses/mit-license.php"
-  },
+  "license": "MIT",
   "private": true
 }
