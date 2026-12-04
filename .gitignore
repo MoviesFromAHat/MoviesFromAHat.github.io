@@ -1,2 +1,5 @@
 node_modules
 elm-stuff
+# Built by GitHub Actions on deploy
+elm.js
+_site
