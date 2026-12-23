@@ -1214,7 +1214,7 @@ entries =
       , year = 2012
       , runtime = 95
       , genres = [ "comedy", "drama", "romance" ]
-      , watched = Watched (date 2021 8 6)
+      , watched = Watched (date 2021 8 5)
       , nsfw = False
       }
     , { title = "Rango"
@@ -1322,7 +1322,7 @@ entries =
       , year = 1982
       , runtime = 113
       , genres = [ "action", "adventure", "sci-fi" ]
-      , watched = Watched (date 2022 8 5)
+      , watched = Watched (date 2022 8 4)
       , nsfw = False
       }
     , { title = "Men in Black"
@@ -1430,7 +1430,7 @@ entries =
       , year = 1998
       , runtime = 97
       , genres = [ "action", "comedy", "crime" ]
-      , watched = Watched (date 2023 8 4)
+      , watched = Watched (date 2023 8 3)
       , nsfw = False
       }
     , { title = "A League of Their Own"
@@ -1520,7 +1520,7 @@ entries =
       , year = 1986
       , runtime = 103
       , genres = [ "comedy" ]
-      , watched = Watched (date 2024 8 2)
+      , watched = Watched (date 2024 8 1)
       , nsfw = False
       }
     , { title = "Nyad"
@@ -1628,7 +1628,7 @@ entries =
       , year = 2024
       , runtime = 104
       , genres = [ "comedy", "drama", "fantasy" ]
-      , watched = Watched (date 2025 8 1)
+      , watched = Watched (date 2025 8 7)
       , nsfw = False
       }
     , { title = "Dungeons & Dragons: Honor Among Thieves"
@@ -1718,7 +1718,7 @@ entries =
       , year = 1971
       , runtime = 91
       , genres = [ "comedy", "drama", "romance" ]
-      , watched = Watched (date 2026 8 7)
+      , watched = Watched (date 2026 8 6)
       , nsfw = False
       }
     , { title = "The Greatest Showman"
