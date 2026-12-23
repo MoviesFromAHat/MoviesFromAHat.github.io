@@ -161,7 +161,7 @@ entries =
       , year = 1973
       , runtime = 129
       , genres = [ "comedy", "crime", "drama" ]
-      , watched = Watched (date 2023 4 7)
+      , watched = Watched (date 2024 6 7)
       , nsfw = False
       }
     , { title = "Westworld"
@@ -188,7 +188,7 @@ entries =
       , year = 1975
       , runtime = 91
       , genres = [ "adventure", "comedy", "fantasy" ]
-      , watched = Watched (date 2024 12 6)
+      , watched = Watched (date 2026 2 6)
       , nsfw = False
       }
     , { title = "The Jerk"
@@ -917,7 +917,7 @@ entries =
       , year = 2012
       , runtime = 127
       , genres = [ "adventure", "drama", "fantasy" ]
-      , watched = Watched (date 2024 9 6)
+      , watched = Watched (date 2025 11 7)
       , nsfw = False
       }
     , { title = "Safety Not Guaranteed"
@@ -1016,7 +1016,7 @@ entries =
       , year = 2016
       , runtime = 102
       , genres = [ "drama", "crime", "thriller" ]
-      , watched = Watched (date 2019 10 4)
+      , watched = Watched (date 2021 2 5)
       , nsfw = False
       }
     , { title = "Eternal Sunshine of the Spotless Mind"
@@ -1025,7 +1025,7 @@ entries =
       , year = 2004
       , runtime = 108
       , genres = [ "drama", "romance", "sci-fi" ]
-      , watched = Watched (date 2019 11 1)
+      , watched = Watched (date 2021 3 5)
       , nsfw = False
       }
     , { title = "Gladiator"
@@ -1142,7 +1142,7 @@ entries =
       , year = 2008
       , runtime = 106
       , genres = [ "action", "biography", "drama" ]
-      , watched = Watched (date 2019 9 6)
+      , watched = Watched (date 2021 1 8)
       , nsfw = False
       }
     , { title = "Bubba Ho Tep"
@@ -1169,7 +1169,7 @@ entries =
       , year = 2004
       , runtime = 101
       , genres = [ "action", "comedy", "crime" ]
-      , watched = Watched (date 2019 12 6)
+      , watched = Watched (date 2021 4 2)
       , nsfw = False
       }
     , { title = "Scott Pilgrim vs. the World"
@@ -1178,7 +1178,7 @@ entries =
       , year = 2010
       , runtime = 112
       , genres = [ "action", "comedy", "fantasy" ]
-      , watched = Watched (date 2020 1 3)
+      , watched = Watched (date 2021 5 7)
       , nsfw = False
       }
     , { title = "GoldenEye"
@@ -1187,7 +1187,7 @@ entries =
       , year = 1995
       , runtime = 130
       , genres = [ "action", "adventure", "thriller" ]
-      , watched = Watched (date 2020 2 7)
+      , watched = Watched (date 2021 6 11)
       , nsfw = False
       }
     , { title = "30 Minutes or Less"
@@ -1196,7 +1196,7 @@ entries =
       , year = 2011
       , runtime = 83
       , genres = [ "action", "comedy", "crime" ]
-      , watched = Watched (date 2020 4 3)
+      , watched = Watched (date 2021 7 2)
       , nsfw = False
       }
     , { title = "Midnight Special"
@@ -1205,7 +1205,7 @@ entries =
       , year = 2016
       , runtime = 112
       , genres = [ "drama", "mystery", "sci-fi" ]
-      , watched = Watched (date 2020 6 5)
+      , watched = Watched (date 2021 8 6)
       , nsfw = False
       }
     , { title = "Moonrise Kingdom"
@@ -1214,7 +1214,7 @@ entries =
       , year = 2012
       , runtime = 95
       , genres = [ "comedy", "drama", "romance" ]
-      , watched = Watched (date 2020 7 10)
+      , watched = Watched (date 2021 9 3)
       , nsfw = False
       }
     , { title = "Rango"
@@ -1223,7 +1223,7 @@ entries =
       , year = 2011
       , runtime = 107
       , genres = [ "animation", "adventure", "comedy" ]
-      , watched = Watched (date 2020 8 7)
+      , watched = Watched (date 2021 10 1)
       , nsfw = False
       }
     , { title = "Talladega Nights: The Ballad of Ricky Bobby"
@@ -1232,7 +1232,7 @@ entries =
       , year = 2006
       , runtime = 110
       , genres = [ "comedy", "sport" ]
-      , watched = Watched (date 2020 9 4)
+      , watched = Watched (date 2021 11 5)
       , nsfw = False
       }
     , { title = "Mystery Men"
@@ -1241,7 +1241,7 @@ entries =
       , year = 1999
       , runtime = 116
       , genres = [ "action", "comedy", "fantasy" ]
-      , watched = Watched (date 2020 10 2)
+      , watched = Watched (date 2021 12 3)
       , nsfw = False
       }
     , { title = "A Knight's Tale"
@@ -1250,7 +1250,7 @@ entries =
       , year = 2001
       , runtime = 132
       , genres = [ "action", "adventure", "romance" ]
-      , watched = Watched (date 2020 11 6)
+      , watched = Watched (date 2022 1 7)
       , nsfw = False
       }
     , { title = "Last Action Hero"
@@ -1259,7 +1259,7 @@ entries =
       , year = 1993
       , runtime = 130
       , genres = [ "action", "adventure", "comedy" ]
-      , watched = Watched (date 2020 12 4)
+      , watched = Watched (date 2022 2 4)
       , nsfw = False
       }
     , { title = "Willy Wonka & the Chocolate Factory"
@@ -1268,7 +1268,7 @@ entries =
       , year = 1971
       , runtime = 100
       , genres = [ "comedy", "fantasy", "musical" ]
-      , watched = Watched (date 2021 1 8)
+      , watched = Watched (date 2022 3 4)
       , nsfw = False
       }
     , { title = "Big Fish"
@@ -1277,7 +1277,7 @@ entries =
       , year = 2003
       , runtime = 120
       , genres = [ "adventure", "drama", "fantasy" ]
-      , watched = Watched (date 2021 2 5)
+      , watched = Watched (date 2022 4 1)
       , nsfw = False
       }
     , { title = "Contagion"
@@ -1286,7 +1286,7 @@ entries =
       , year = 2011
       , runtime = 106
       , genres = [ "drama", "thriller" ]
-      , watched = Watched (date 2021 3 5)
+      , watched = Watched (date 2022 5 6)
       , nsfw = False
       }
     , { title = "Flightplan"
@@ -1295,7 +1295,7 @@ entries =
       , year = 2005
       , runtime = 94
       , genres = [ "drama", "mystery", "thriller" ]
-      , watched = Watched (date 2021 4 2)
+      , watched = Watched (date 2022 6 10)
       , nsfw = False
       }
     , { title = "Total Recall"
@@ -1304,7 +1304,7 @@ entries =
       , year = 2012
       , runtime = 118
       , genres = [ "action", "adventure", "sci-fi" ]
-      , watched = Watched (date 2021 5 7)
+      , watched = Watched (date 2022 7 1)
       , nsfw = False
       }
     , { title = "The Imitation Game"
@@ -1313,7 +1313,7 @@ entries =
       , year = 2014
       , runtime = 114
       , genres = [ "biography", "drama", "thriller" ]
-      , watched = Watched (date 2021 6 4)
+      , watched = Watched (date 2022 8 5)
       , nsfw = False
       }
     , { title = "Star Trek II: The Wrath of Khan"
@@ -1322,7 +1322,7 @@ entries =
       , year = 1982
       , runtime = 113
       , genres = [ "action", "adventure", "sci-fi" ]
-      , watched = Watched (date 2021 7 2)
+      , watched = Watched (date 2022 9 2)
       , nsfw = False
       }
     , { title = "Men in Black"
@@ -1331,7 +1331,7 @@ entries =
       , year = 1997
       , runtime = 94
       , genres = [ "action", "comedy", "sci-fi" ]
-      , watched = Watched (date 2021 8 6)
+      , watched = Watched (date 2022 10 7)
       , nsfw = False
       }
     , { title = "The Tomorrow War"
@@ -1340,7 +1340,7 @@ entries =
       , year = 2021
       , runtime = 138
       , genres = [ "action", "adventure", "sci-fi" ]
-      , watched = Watched (date 2021 9 3)
+      , watched = Watched (date 2022 11 4)
       , nsfw = False
       }
     , { title = "Edward Scissorhands"
@@ -1349,7 +1349,7 @@ entries =
       , year = 1990
       , runtime = 105
       , genres = [ "drama", "fantasy", "romance" ]
-      , watched = Watched (date 2021 10 1)
+      , watched = Watched (date 2022 12 2)
       , nsfw = False
       }
     , { title = "Elf"
@@ -1358,7 +1358,7 @@ entries =
       , year = 2003
       , runtime = 97
       , genres = [ "comedy", "fantasy" ]
-      , watched = Watched (date 2021 11 5)
+      , watched = Watched (date 2023 1 13)
       , nsfw = False
       }
     , { title = "Hail, Caesar!"
@@ -1367,7 +1367,7 @@ entries =
       , year = 2016
       , runtime = 106
       , genres = [ "comedy", "drama", "mystery" ]
-      , watched = Watched (date 2021 12 3)
+      , watched = Watched (date 2023 2 3)
       , nsfw = False
       }
     , { title = "The Hunt for Red October"
@@ -1376,7 +1376,7 @@ entries =
       , year = 1990
       , runtime = 129
       , genres = [ "action", "adventure", "thriller" ]
-      , watched = Watched (date 2022 1 7)
+      , watched = Watched (date 2023 3 3)
       , nsfw = False
       }
     , { title = "Operation Mincemeat"
@@ -1385,7 +1385,7 @@ entries =
       , year = 2021
       , runtime = 128
       , genres = [ "drama", "history", "war" ]
-      , watched = Watched (date 2022 2 4)
+      , watched = Watched (date 2023 4 7)
       , nsfw = False
       }
     , { title = "The Peanut Butter Falcon"
@@ -1394,7 +1394,7 @@ entries =
       , year = 2019
       , runtime = 97
       , genres = [ "adventure", "comedy", "drama" ]
-      , watched = Watched (date 2022 3 4)
+      , watched = Watched (date 2023 5 5)
       , nsfw = False
       }
     , { title = "R.I.P.D."
@@ -1403,7 +1403,7 @@ entries =
       , year = 2013
       , runtime = 96
       , genres = [ "action", "comedy", "fantasy" ]
-      , watched = Watched (date 2022 4 1)
+      , watched = Watched (date 2023 6 9)
       , nsfw = False
       }
     , { title = "The World's Fastest Indian"
@@ -1412,7 +1412,7 @@ entries =
       , year = 2005
       , runtime = 127
       , genres = [ "biography", "drama", "sport" ]
-      , watched = Watched (date 2022 5 6)
+      , watched = Watched (date 2023 7 14)
       , nsfw = False
       }
     , { title = "RV"
@@ -1421,7 +1421,7 @@ entries =
       , year = 2006
       , runtime = 99
       , genres = [ "adventure", "comedy" ]
-      , watched = Watched (date 2022 6 3)
+      , watched = Watched (date 2023 8 4)
       , nsfw = False
       }
     , { title = "Rush Hour"
@@ -1430,7 +1430,7 @@ entries =
       , year = 1998
       , runtime = 97
       , genres = [ "action", "comedy", "crime" ]
-      , watched = Watched (date 2022 7 1)
+      , watched = Watched (date 2023 9 1)
       , nsfw = False
       }
     , { title = "A League of Their Own"
@@ -1439,7 +1439,7 @@ entries =
       , year = 1992
       , runtime = 122
       , genres = [ "comedy", "drama", "sport" ]
-      , watched = Watched (date 2022 8 5)
+      , watched = Watched (date 2023 10 6)
       , nsfw = False
       }
     , { title = "Arrival"
@@ -1448,7 +1448,7 @@ entries =
       , year = 2016
       , runtime = 116
       , genres = [ "drama", "mystery", "sci-fi" ]
-      , watched = Watched (date 2022 9 2)
+      , watched = Watched (date 2023 11 3)
       , nsfw = False
       }
     , { title = "Eurovision Song Contest: The Story of Fire Saga"
@@ -1457,7 +1457,7 @@ entries =
       , year = 2020
       , runtime = 121
       , genres = [ "comedy", "music" ]
-      , watched = Watched (date 2022 10 7)
+      , watched = Watched (date 2023 12 1)
       , nsfw = False
       }
     , { title = "How the Grinch Stole Christmas"
@@ -1466,7 +1466,7 @@ entries =
       , year = 2000
       , runtime = 105
       , genres = [ "comedy", "fantasy" ]
-      , watched = Watched (date 2022 11 4)
+      , watched = Watched (date 2024 1 12)
       , nsfw = False
       }
     , { title = "The Lego Movie"
@@ -1475,7 +1475,7 @@ entries =
       , year = 2014
       , runtime = 101
       , genres = [ "animation", "action", "adventure", "comedy" ]
-      , watched = Watched (date 2022 12 2)
+      , watched = Watched (date 2024 2 2)
       , nsfw = False
       }
     , { title = "Nimona"
@@ -1484,7 +1484,7 @@ entries =
       , year = 2023
       , runtime = 102
       , genres = [ "animation", "action", "adventure" ]
-      , watched = Watched (date 2023 1 6)
+      , watched = Watched (date 2024 3 1)
       , nsfw = False
       }
     , { title = "Best in Show"
@@ -1493,7 +1493,7 @@ entries =
       , year = 2000
       , runtime = 90
       , genres = [ "comedy" ]
-      , watched = Watched (date 2023 2 3)
+      , watched = Watched (date 2024 4 5)
       , nsfw = False
       }
     , { title = "Galaxy Quest"
@@ -1502,7 +1502,7 @@ entries =
       , year = 1999
       , runtime = 102
       , genres = [ "adventure", "comedy", "sci-fi" ]
-      , watched = Watched (date 2023 3 3)
+      , watched = Watched (date 2024 5 3)
       , nsfw = False
       }
     , { title = "Beverly Hills Ninja"
@@ -1511,7 +1511,7 @@ entries =
       , year = 1997
       , runtime = 85
       , genres = [ "action", "comedy" ]
-      , watched = Watched (date 2023 5 5)
+      , watched = Watched (date 2024 7 12)
       , nsfw = False
       }
     , { title = "Ferris Bueller's Day Off"
@@ -1520,7 +1520,7 @@ entries =
       , year = 1986
       , runtime = 103
       , genres = [ "comedy" ]
-      , watched = Watched (date 2023 6 2)
+      , watched = Watched (date 2024 8 2)
       , nsfw = False
       }
     , { title = "Nyad"
@@ -1529,7 +1529,7 @@ entries =
       , year = 2023
       , runtime = 121
       , genres = [ "biography", "drama", "sport" ]
-      , watched = Watched (date 2023 7 7)
+      , watched = Watched (date 2024 9 13)
       , nsfw = False
       }
     , { title = "Crazy Rich Asians"
@@ -1538,7 +1538,7 @@ entries =
       , year = 2018
       , runtime = 116
       , genres = [ "comedy", "drama", "romance" ]
-      , watched = Watched (date 2023 8 4)
+      , watched = Watched (date 2024 10 4)
       , nsfw = False
       }
     , { title = "Beetlejuice"
@@ -1547,7 +1547,7 @@ entries =
       , year = 1988
       , runtime = 92
       , genres = [ "comedy", "fantasy" ]
-      , watched = Watched (date 2023 9 1)
+      , watched = Watched (date 2024 11 1)
       , nsfw = False
       }
     , { title = "Enola Holmes"
@@ -1556,7 +1556,7 @@ entries =
       , year = 2020
       , runtime = 123
       , genres = [ "action", "adventure", "crime" ]
-      , watched = Watched (date 2023 10 6)
+      , watched = Watched (date 2024 12 6)
       , nsfw = False
       }
     , { title = "Innerspace"
@@ -1565,7 +1565,7 @@ entries =
       , year = 1987
       , runtime = 120
       , genres = [ "action", "adventure", "comedy", "sci-fi" ]
-      , watched = Watched (date 2023 11 3)
+      , watched = Watched (date 2025 1 10)
       , nsfw = False
       }
     , { title = "The Age of Adaline"
@@ -1574,7 +1574,7 @@ entries =
       , year = 2015
       , runtime = 112
       , genres = [ "drama", "fantasy", "romance" ]
-      , watched = Watched (date 2023 12 1)
+      , watched = Watched (date 2025 2 7)
       , nsfw = False
       }
     , { title = "Labyrinth"
@@ -1583,7 +1583,7 @@ entries =
       , year = 1986
       , runtime = 97
       , genres = [ "adventure", "fantasy", "musical" ]
-      , watched = Watched (date 2024 1 5)
+      , watched = Watched (date 2025 3 7)
       , nsfw = False
       }
     , { title = "Groundhog Day"
@@ -1592,7 +1592,7 @@ entries =
       , year = 1993
       , runtime = 101
       , genres = [ "comedy", "drama", "fantasy" ]
-      , watched = Watched (date 2024 2 2)
+      , watched = Watched (date 2025 4 4)
       , nsfw = False
       }
     , { title = "Dirty Rotten Scoundrels"
@@ -1601,7 +1601,7 @@ entries =
       , year = 1988
       , runtime = 110
       , genres = [ "comedy", "crime" ]
-      , watched = Watched (date 2024 3 1)
+      , watched = Watched (date 2025 5 2)
       , nsfw = False
       }
     , { title = "The Princess Bride"
@@ -1610,7 +1610,7 @@ entries =
       , year = 1987
       , runtime = 94
       , genres = [ "adventure", "fantasy", "romance" ]
-      , watched = Watched (date 2024 4 5)
+      , watched = Watched (date 2025 6 6)
       , nsfw = False
       }
     , { title = "Independence Day"
@@ -1619,7 +1619,7 @@ entries =
       , year = 1996
       , runtime = 144
       , genres = [ "action", "adventure", "sci-fi" ]
-      , watched = Watched (date 2024 5 3)
+      , watched = Watched (date 2025 7 11)
       , nsfw = False
       }
     , { title = "IF"
@@ -1628,7 +1628,7 @@ entries =
       , year = 2024
       , runtime = 104
       , genres = [ "comedy", "drama", "fantasy" ]
-      , watched = Watched (date 2024 6 7)
+      , watched = Watched (date 2025 8 1)
       , nsfw = False
       }
     , { title = "Dungeons & Dragons: Honor Among Thieves"
@@ -1637,7 +1637,7 @@ entries =
       , year = 2023
       , runtime = 108
       , genres = [ "action", "adventure", "comedy", "fantasy" ]
-      , watched = Watched (date 2024 7 5)
+      , watched = Watched (date 2025 9 12)
       , nsfw = False
       }
     , { title = "The Martian"
@@ -1646,7 +1646,7 @@ entries =
       , year = 2015
       , runtime = 141
       , genres = [ "adventure", "drama", "sci-fi" ]
-      , watched = Watched (date 2024 8 2)
+      , watched = Watched (date 2025 10 3)
       , nsfw = False
       }
     , { title = "Super 8"
@@ -1655,7 +1655,7 @@ entries =
       , year = 2011
       , runtime = 112
       , genres = [ "mystery", "sci-fi", "thriller" ]
-      , watched = Watched (date 2024 10 4)
+      , watched = Watched (date 2025 12 5)
       , nsfw = False
       }
     , { title = "The Adam Project"
@@ -1664,7 +1664,7 @@ entries =
       , year = 2022
       , runtime = 106
       , genres = [ "action", "adventure", "comedy", "sci-fi" ]
-      , watched = Watched (date 2024 11 1)
+      , watched = Watched (date 2026 1 9)
       , nsfw = False
       }
     , { title = "Spider-Man: Into the Spider-Verse"
@@ -1673,7 +1673,7 @@ entries =
       , year = 2018
       , runtime = 116
       , genres = [ "animation", "action", "adventure" ]
-      , watched = Watched (date 2025 1 3)
+      , watched = Watched (date 2026 3 6)
       , nsfw = False
       }
     , { title = "Beetlejuice Beetlejuice"
@@ -1682,7 +1682,7 @@ entries =
       , year = 2024
       , runtime = 104
       , genres = [ "comedy", "fantasy", "horror" ]
-      , watched = Watched (date 2025 2 7)
+      , watched = Watched (date 2026 4 3)
       , nsfw = False
       }
     , { title = "The Mummy"
@@ -1691,7 +1691,7 @@ entries =
       , year = 1999
       , runtime = 124
       , genres = [ "action", "adventure", "fantasy" ]
-      , watched = Watched (date 2025 3 7)
+      , watched = Watched (date 2026 5 1)
       , nsfw = False
       }
     , { title = "The Devil Wears Prada"
@@ -1700,7 +1700,7 @@ entries =
       , year = 2006
       , runtime = 109
       , genres = [ "comedy", "drama" ]
-      , watched = Watched (date 2025 4 4)
+      , watched = Watched (date 2026 6 5)
       , nsfw = False
       }
     , { title = "The Karate Kid"
@@ -1709,7 +1709,7 @@ entries =
       , year = 1984
       , runtime = 126
       , genres = [ "action", "drama", "sport" ]
-      , watched = Watched (date 2025 5 2)
+      , watched = Watched (date 2026 7 10)
       , nsfw = False
       }
     , { title = "Harold and Maude"
@@ -1718,7 +1718,7 @@ entries =
       , year = 1971
       , runtime = 91
       , genres = [ "comedy", "drama", "romance" ]
-      , watched = Watched (date 2025 6 6)
+      , watched = Watched (date 2026 8 7)
       , nsfw = False
       }
     , { title = "The Greatest Showman"
@@ -1727,7 +1727,7 @@ entries =
       , year = 2017
       , runtime = 105
       , genres = [ "biography", "drama", "musical" ]
-      , watched = Watched (date 2025 7 11)
+      , watched = Watched (date 2026 9 4)
       , nsfw = False
       }
     , { title = "The Goonies"
@@ -1736,7 +1736,7 @@ entries =
       , year = 1985
       , runtime = 114
       , genres = [ "adventure", "comedy" ]
-      , watched = Watched (date 2025 8 1)
+      , watched = Watched (date 2026 10 2)
       , nsfw = False
       }
     , { title = "Napoleon Dynamite"
@@ -1745,7 +1745,7 @@ entries =
       , year = 2004
       , runtime = 82
       , genres = [ "comedy" ]
-      , watched = Watched (date 2025 9 5)
+      , watched = Watched (date 2026 11 6)
       , nsfw = False
       }
     , { title = "Ace Ventura: Pet Detective"
