@@ -1748,6 +1748,15 @@ entries =
       , watched = Watched (date 2026 11 6)
       , nsfw = False
       }
+    , { title = "National Lampoon's Christmas Vacation"
+      , url = "https://www.imdb.com/title/tt0097958/"
+      , img = "national-lampoon-s-christmas-vacation.jpg"
+      , year = 1989
+      , runtime = 93
+      , genres = [ "comedy" ]
+      , watched = Watched (date 2026 12 4)
+      , nsfw = False
+      }
     , { title = "Ace Ventura: Pet Detective"
       , url = "https://www.imdb.com/title/tt0109040/"
       , img = "ace-ventura-pet-detective.jpg"
