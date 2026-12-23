@@ -2522,4 +2522,13 @@ entries =
       , watched = Unwatched
       , nsfw = False
       }
+    , { title = "Young Frankenstein"
+      , url = "https://www.imdb.com/title/tt0072431/"
+      , img = "young-frankenstein.jpg"
+      , year = 1974
+      , runtime = 106
+      , genres = [ "comedy", "horror" ]
+      , watched = Unwatched
+      , nsfw = False
+      }
     ]
